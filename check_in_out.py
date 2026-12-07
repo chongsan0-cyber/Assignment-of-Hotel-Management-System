@@ -320,7 +320,10 @@ class CheckInOut:
 
         bookings = sorted(
             self.app.conn.data["bookings"],
-            key=lambda booking: booking["booking_id"],
+            key=lambda booking: (
+                booking.get("scheduled_check_in_date", ""),
+                booking["booking_id"]
+            ),
             reverse=True
         )
 
@@ -352,11 +355,20 @@ class CheckInOut:
             if room_type is None and room:
                 room_type = room["room_type"]
 
+            booking_date = booking.get("scheduled_check_in_date", "")
+            try:
+                booking_date = datetime.strptime(
+                    booking_date,
+                    "%Y-%m-%d"
+                ).strftime("%d/%m/%Y")
+            except ValueError:
+                pass
+
             target_tree.insert(
                 "",
                 "end",
                 values=(
-                    booking.get("scheduled_check_in_date", ""),
+                    booking_date,
                     booking["booking_id"],
                     booking["guest_name"],
                     booking["room_number"],

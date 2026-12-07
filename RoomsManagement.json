@@ -10,7 +10,7 @@
             "room_number": "003",
             "room_type": "Double",
             "nightly_rate": 180,
-            "status": "Available"
+            "status": "Reserved"
         },
         {
             "room_number": "999",
@@ -22,6 +22,12 @@
             "room_number": "666",
             "room_type": "Suite",
             "nightly_rate": 350,
+            "status": "Reserved"
+        },
+        {
+            "room_number": "005",
+            "room_type": "Single",
+            "nightly_rate": 120,
             "status": "Available"
         }
     ],
@@ -73,6 +79,26 @@
             "check_in_time": "00:21:42",
             "check_out_date": "08/12/2026",
             "check_out_time": "00:22:07"
+        },
+        {
+            "booking_id": 439476,
+            "guest_name": "CandyWong",
+            "room_number": "666",
+            "room_type": "Suite",
+            "nights": 2,
+            "total_cost": 700,
+            "status": "Reserved",
+            "scheduled_check_in_date": "2026-12-11"
+        },
+        {
+            "booking_id": 787112,
+            "guest_name": "AnQi",
+            "room_number": "003",
+            "room_type": "Double",
+            "nights": 2,
+            "total_cost": 360,
+            "status": "Reserved",
+            "scheduled_check_in_date": "2026-12-18"
         }
     ]
 }
