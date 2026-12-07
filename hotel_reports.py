@@ -275,7 +275,7 @@ class HotelReports:
             # Report Title
             story.append(
                 Paragraph(
-                    "KEPONG HOTEL",
+                    "LUXE HOTEL",
                     title_style
                 )
             )

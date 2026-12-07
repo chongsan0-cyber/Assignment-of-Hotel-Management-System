@@ -137,16 +137,7 @@ class CheckInOut:
 
         # Date Information
 
-        self.date_var = tk.StringVar(
-            value="Select a booking to view its date information."
-        )
 
-        ttk.Label(
-            self.records_page,
-            textvariable=self.date_var,
-            font=(FONT, 10),
-            wraplength=700
-        ).pack(anchor="w", pady=10)
 
     def update_current_time(self):
 
